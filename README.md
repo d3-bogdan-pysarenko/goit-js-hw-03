@@ -1,2 +1,2 @@
-# goit-js-hw-02
-HW 2
+# goit-js-hw-03
+HW 3
